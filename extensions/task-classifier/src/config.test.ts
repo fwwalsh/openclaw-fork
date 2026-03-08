@@ -26,7 +26,7 @@ describe("config validation", () => {
         chat: "google/gemini-2.5-flash",
         technical: "anthropic/claude-sonnet-4-6",
         analysis: "anthropic/claude-opus-4-6",
-        repetitive: "ollama/qwen3:14b-nothink",
+        repetitive: "mlx/mlx-community/Qwen3.5-9B-MLX-4bit",
       },
     };
     const result = classifyTask("anything", minConfig);
@@ -44,7 +44,7 @@ describe("config validation", () => {
 
   it("existing openclaw config + taskClassifier fields merge cleanly", () => {
     const existingConfig = {
-      agents: { defaults: { model: { primary: "ollama/qwen3:14b-nothink" } } },
+      agents: { defaults: { model: { primary: "mlx/mlx-community/Qwen3.5-9B-MLX-4bit" } } },
       plugins: { entries: { discord: { enabled: true } } },
     };
     const withClassifier = {

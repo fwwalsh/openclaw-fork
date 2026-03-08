@@ -133,7 +133,7 @@ export function getDefaultConfig(): ClassifierConfig {
       chat: "google/gemini-2.5-flash",
       technical: "anthropic/claude-sonnet-4-6",
       analysis: "anthropic/claude-opus-4-6",
-      repetitive: "ollama/qwen3:14b-nothink",
+      repetitive: "mlx/mlx-community/Qwen3.5-9B-MLX-4bit",
     },
   };
 }
