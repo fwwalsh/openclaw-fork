@@ -1,0 +1,7 @@
+services:
+  task-classifier-tests:
+    build:
+      context: ../..
+      dockerfile: extensions/task-classifier/Dockerfile.test
+    environment:
+      - CI=true
